@@ -1,2 +1,1 @@
 # Enter Application ID to revoke. One ID per line
-HQA65-LMHKY
