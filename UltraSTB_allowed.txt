@@ -1,1 +1,4 @@
-
+# UltraSTB Public Allowlist (copy this file to your public access repo)
+# One Install ID per line. Blank lines and lines starting with # are ignored.
+# Matching ignores dashes and case (e.g., HQA65-LMHKY == hqa65lmhky).
+# Removing a line revokes access on the next online check.
