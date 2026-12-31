@@ -3,3 +3,4 @@
 # Matching ignores dashes and case (e.g., HQA65-LMHKY == hqa65lmhky).
 # Removing a line revokes access on the next online check.
 XW7UW-968AT
+PNPQ9-WYLS8
